@@ -29,7 +29,7 @@ Mesma stack do sistema principal (CRM/propostas), para depois integrar ou mover 
 - **Autenticação:** Supabase Auth. Perfil (`dono`, `financeiro`, `vendedor`) e `empresa_id` ficam numa tabela de vínculo usuário × empresa.
 - **Hospedagem:** VPS com Docker (Next.js em modo `standalone`).
 - **Testes:** Vitest em `tests/`.
-- **Dinheiro:** centavos em `bigint` no banco e `number` inteiro no TS (sempre inteiro; percentuais em pontos-base ou decimal exato, nunca float solto).
+- **Dinheiro:** centavos em `bigint` no banco e `number` inteiro no TS. **Percentuais em pontos-base** (1% = 100, 100% = 10000). Contas intermediárias em `bigint`, arredondamento explícito só no fim. Ver `src/shared/numeros.ts`. Nunca float.
 - **Validação:** Zod nas fronteiras (formulários, API, mapeamento do Bling).
 
 ## Convenções

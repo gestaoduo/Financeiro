@@ -5,7 +5,7 @@
 - [ ] Estrutura base, autenticação e perfis (dono, financeiro, vendedor), `empresa_id` em tudo
 - [ ] Tabelas: empresas, categorias_financeiras, lancamentos, fechamentos_mensais, parametros_financeiros, bling_raw, auditoria
 - [ ] Seed com dados fictícios
-- [ ] Funções puras de cálculo + testes (caso da spec)
+- [x] Funções puras de cálculo + testes (caso da spec)
 - [ ] OAuth do Bling + importação de categorias
 - [ ] Tela de classificação de categorias
 - [ ] Importação de contas a pagar e a receber
