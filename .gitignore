@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.log
+.DS_Store
+*.sqlite
+*.db
+backups/
+
+# Next.js / Node
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
